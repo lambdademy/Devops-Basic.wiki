@@ -7,5 +7,7 @@ Sau một hồi lượm lặc trên mạng, mình tìm được một sơ đồ 
 
 ![cơ chế hoạt động của rabbitmq và celery](https://imgur.com/a/pV5dUQv)
 
+![Cơ chế hoạt động]([Imgur](https://i.imgur.com/1LQi50j.png))
+
 Từ hình ảnh ta dể dàng phân chia ra 2 block: Comsumer(celery worker) và Broker(RabbitMQ). 
 1. RabbitMQ
